@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Tiniest Tiger</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 1024px; height: 1024px; overflow: hidden; background: #ffe3ae; }
+  svg { display: block; width: 1024px; height: 1024px; }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A tiny orange tabby kitten peeking out of a cardboard box in warm morning light">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffedc2"/>
+      <stop offset="0.55" stop-color="#ffe0a4"/>
+      <stop offset="1" stop-color="#ffd08a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff6d8" stop-opacity="0.95"/>
+      <stop offset="0.6" stop-color="#ffedb5" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffedb5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="boxfront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d29a55"/>
+      <stop offset="1" stop-color="#bd8140"/>
+    </linearGradient>
+  </defs>
+
+  <!-- warm morning background -->
+  <rect width="1024" height="1024" fill="url(#sky)"/>
+  <circle cx="830" cy="150" r="330" fill="url(#sun)"/>
+  <g fill="#fff3cf" opacity="0.38">
+    <polygon points="700,0 760,0 512,640 452,640"/>
+    <polygon points="880,0 920,0 700,700 660,700"/>
+    <polygon points="1024,120 1024,180 700,760 660,720"/>
+  </g>
+  <!-- soft dots of light -->
+  <g fill="#fff6d8" opacity="0.5">
+    <circle cx="150" cy="180" r="14"/>
+    <circle cx="210" cy="120" r="9"/>
+    <circle cx="120" cy="300" r="8"/>
+    <circle cx="930" cy="330" r="12"/>
+    <circle cx="880" cy="430" r="7"/>
+  </g>
+
+  <!-- floor shadow -->
+  <ellipse cx="512" cy="1005" rx="430" ry="28" fill="#a06a2e" opacity="0.22"/>
+
+  <!-- tail curled around the right side of the box -->
+  <g>
+    <path d="M 905 760 C 985 780 1005 860 965 920 C 935 965 865 970 845 930" fill="none" stroke="#e8893a" stroke-width="46" stroke-linecap="round"/>
+    <path d="M 958 800 L 930 838" stroke="#d97b2f" stroke-width="10" stroke-linecap="round"/>
+    <path d="M 978 855 L 946 888" stroke="#d97b2f" stroke-width="10" stroke-linecap="round"/>
+    <path d="M 955 905 L 920 928" stroke="#d97b2f" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="845" cy="930" r="24" fill="#f7ab5e"/>
+  </g>
+
+  <!-- box back interior -->
+  <rect x="80" y="650" width="864" height="160" fill="#9c6a33"/>
+  <rect x="80" y="650" width="864" height="14" fill="#7d5226"/>
+  <!-- box side flaps -->
+  <polygon points="80,650 28,700 28,830 80,800" fill="#b57f42"/>
+  <polygon points="944,650 996,700 996,830 944,800" fill="#b57f42"/>
+
+  <!-- kitten chest above the box edge -->
+  <ellipse cx="512" cy="800" rx="215" ry="105" fill="#f7ab5e"/>
+  <path d="M 430 770 Q 512 745 594 770" fill="none" stroke="#e07f2e" stroke-width="12" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- ears -->
+  <path d="M 262 300 C 225 212 210 150 228 118 C 236 102 256 104 272 118 C 305 152 345 205 372 252 C 340 294 300 310 262 300 Z" fill="#f7ab5e"/>
+  <path d="M 762 300 C 799 212 814 150 796 118 C 788 102 768 104 752 118 C 719 152 679 205 652 252 C 684 294 724 310 762 300 Z" fill="#f7ab5e"/>
+  <path d="M 274 272 C 250 206 244 160 256 138 C 262 128 274 130 284 140 C 307 168 330 205 348 240 C 325 268 300 282 274 272 Z" fill="#f2a0a0"/>
+  <path d="M 750 272 C 774 206 780 160 768 138 C 762 128 750 130 740 140 C 717 168 694 205 676 240 C 699 268 724 282 750 272 Z" fill="#f2a0a0"/>
+  <path d="M 290 250 C 300 225 315 200 330 180" fill="none" stroke="#e07f2e" stroke-width="10" stroke-linecap="round" opacity="0.6"/>
+  <path d="M 734 250 C 724 225 709 200 694 180" fill="none" stroke="#e07f2e" stroke-width="10" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- head -->
+  <ellipse cx="512" cy="480" rx="320" ry="285" fill="#f7ab5e"/>
+  <!-- cheek fluff -->
+  <ellipse cx="300" cy="600" rx="70" ry="55" fill="#fbc07f" opacity="0.65"/>
+  <ellipse cx="724" cy="600" rx="70" ry="55" fill="#fbc07f" opacity="0.65"/>
+  <!-- muzzle -->
+  <ellipse cx="512" cy="600" rx="165" ry="105" fill="#fdd9a8"/>
+
+  <!-- forehead stripes -->
+  <g stroke="#e07f2e" stroke-width="24" stroke-linecap="round" fill="none">
+    <path d="M 512 208 L 512 292"/>
+    <path d="M 432 226 Q 448 262 442 300"/>
+    <path d="M 592 226 Q 576 262 582 300"/>
+  </g>
+  <!-- cheek stripes -->
+  <g stroke="#e07f2e" stroke-width="14" stroke-linecap="round" fill="none" opacity="0.85">
+    <path d="M 238 470 Q 268 488 282 516"/>
+    <path d="M 232 540 Q 262 552 280 576"/>
+    <path d="M 786 470 Q 756 488 742 516"/>
+    <path d="M 792 540 Q 762 552 744 576"/>
+  </g>
+
+  <!-- eyes -->
+  <g>
+    <ellipse cx="388" cy="470" rx="82" ry="98" fill="#fff6e8"/>
+    <ellipse cx="636" cy="470" rx="82" ry="98" fill="#fff6e8"/>
+    <circle cx="388" cy="478" r="60" fill="#7fae62"/>
+    <circle cx="636" cy="478" r="60" fill="#7fae62"/>
+    <ellipse cx="388" cy="478" rx="25" ry="46" fill="#241a12"/>
+    <ellipse cx="636" cy="478" rx="25" ry="46" fill="#241a12"/>
+    <circle cx="366" cy="448" r="18" fill="#ffffff"/>
+    <circle cx="614" cy="448" r="18" fill="#ffffff"/>
+    <circle cx="404" cy="502" r="8" fill="#ffffff" opacity="0.9"/>
+    <circle cx="652" cy="502" r="8" fill="#ffffff" opacity="0.9"/>
+    <path d="M 312 400 Q 388 368 464 402" fill="none" stroke="#d97b2f" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 560 402 Q 636 368 712 400" fill="none" stroke="#d97b2f" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <!-- nose and mouth -->
+  <path d="M 486 566 Q 512 554 538 566 Q 534 592 512 600 Q 490 592 486 566 Z" fill="#e87a7a"/>
+  <circle cx="500" cy="570" r="5" fill="#f6a8a8"/>
+  <path d="M 512 600 L 512 622 M 512 622 Q 494 642 470 632 M 512 622 Q 530 642 554 632" fill="none" stroke="#a05a28" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- blush -->
+  <circle cx="298" cy="618" r="34" fill="#f28c7a" opacity="0.35"/>
+  <circle cx="726" cy="618" r="34" fill="#f28c7a" opacity="0.35"/>
+
+  <!-- whiskers -->
+  <g stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.8" fill="none">
+    <path d="M 330 578 L 208 556"/>
+    <path d="M 334 604 L 212 610"/>
+    <path d="M 334 630 L 224 656"/>
+    <path d="M 694 578 L 816 556"/>
+    <path d="M 690 604 L 812 610"/>
+    <path d="M 690 630 L 800 656"/>
+  </g>
+
+  <!-- box front -->
+  <rect x="80" y="790" width="864" height="234" fill="url(#boxfront)"/>
+  <rect x="80" y="790" width="864" height="12" fill="#e0aa63"/>
+  <rect x="492" y="790" width="40" height="234" fill="#b97f3e" opacity="0.55"/>
+  <polygon points="80,790 80,1024 150,1024 150,790" fill="#a9743a" opacity="0.45"/>
+  <polygon points="944,790 944,1024 874,1024 874,790" fill="#a9743a" opacity="0.45"/>
+  <path d="M 120 960 L 904 960" stroke="#a9743a" stroke-width="4" opacity="0.4"/>
+
+  <!-- one paw draped over the box edge -->
+  <path d="M 352 758 Q 338 830 358 882 Q 376 908 408 902 Q 444 896 454 858 Q 464 810 450 762 Q 400 742 352 758 Z" fill="#f7ab5e"/>
+  <path d="M 366 800 Q 400 786 440 800" fill="none" stroke="#e07f2e" stroke-width="10" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 372 838 Q 404 826 438 838" fill="none" stroke="#e07f2e" stroke-width="10" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 388 884 Q 392 898 404 900 M 412 888 Q 414 900 424 900" fill="none" stroke="#a05a28" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="406" cy="862" rx="16" ry="12" fill="#f2a0a0" opacity="0.9"/>
+</svg>
+</body>
+</html>
